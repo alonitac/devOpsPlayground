@@ -3,3 +3,5 @@
 .idea
 # python
 venv
+config.bat
+node_modules
