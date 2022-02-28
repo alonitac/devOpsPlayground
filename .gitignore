@@ -5,3 +5,5 @@
 venv
 */.terraform*
 */terraform.tfstate*
+config.bat
+node_modules
